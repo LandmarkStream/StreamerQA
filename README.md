@@ -1,6 +1,6 @@
 # StreamerQA: live streaming help for Twitch, Kick, YouTube and TikTok
 
-Niche understanding of Twitch, Kick and other streaming platforms: 1,437 English question-and-answer conversations about running a live stream. They cover OBS and encoder settings, chatbots and alerts (Nightbot, StreamElements, Streamlabs, Streamer.bot, Lumia Stream and others), earning money on each platform, platform rules, growing a small channel, and stream ideas such as subathons, charity streams and holiday streams.
+Niche understanding of Twitch, Kick, Rumble and other streaming platforms: 1,996 English question-and-answer conversations about running a live stream and the culture around it. They cover OBS and encoder settings, chatbots and alerts (Nightbot, StreamElements, Streamlabs, Streamer.bot, Lumia Stream and others), earning money on each platform, platform rules, growing a small channel, and stream ideas such as subathons, charity streams and holiday streams. They also cover Twitch's history and lore, the history of other platforms (Mixer, Kick, YouTube Gaming, Facebook Gaming, Rumble and more), newer platforms such as Velora, BEAM and VPZONE, community culture (emotes, r/LivestreamFail, chat habits and trolling eras), and advice from well-known streamers in their own words.
 
 The questions are modelled on what streamers really ask in public forums, support communities and help pages, written the way they type (lowercase, typos, half-sentences). The answers are direct, specific and dated. Every answer rests on a list of sourced facts, and every record names the facts it uses, so any claim can be checked against its source.
 
@@ -12,16 +12,18 @@ Every conversation has one **kind**: what sort of question it is.
 
 | Kind | What the question is about | Records |
 |---|---|---|
-| `technical` | Setting up and fixing things: OBS, encoders, bitrate, browser sources, alerts, bot commands, timers | 704 |
-| `comparison` | Which tool to use, or one tool against another | 302 |
-| `monetization` | Earning: subs, tips, fees, payouts, tax forms | 280 |
-| `ideation` | What to stream: events, subathons, streamathons, holiday and charity streams | 57 |
-| `policy` | Platform rules: eligibility, terms, music and copyright, giveaways, gambling | 51 |
-| `growth` | Growing an audience and a community | 43 |
+| `technical` | Setting up and fixing things: OBS, encoders, bitrate, browser sources, alerts, bot commands, timers | 755 |
+| `comparison` | Which tool to use, or one tool against another | 311 |
+| `monetization` | Earning: subs, tips, fees, payouts, tax forms | 317 |
+| `ideation` | What to stream: events, subathons, streamathons, holiday and charity streams | 67 |
+| `policy` | Platform rules: eligibility, terms, music and copyright, giveaways, gambling | 53 |
+| `history` | Twitch's history and lore, and the history of other platforms | 244 |
+| `growth` | Growing an audience and a community, and advice from well-known streamers | 155 |
+| `culture` | Community culture: emotes, chat habits, r/LivestreamFail, trolling eras, raids | 94 |
 
 ![Conversations by streaming platform](assets/platforms.png)
 
-Every conversation has one **platform**: the platform the question is about, `multi` when it spans several, or `none` when it is not tied to one (an OBS setting, a stream idea). The `platforms` list keeps every platform involved: Twitch 510, YouTube 267, Kick 228, TikTok 132, Rumble 56, Facebook 8, not platform-specific 527.
+Every conversation has one **platform**: the platform the question is about, `multi` when it spans several, or `none` when it is not tied to one (an OBS setting, a stream idea, a piece of general advice). The `platforms` list keeps every platform involved: Twitch 745, YouTube 303, Kick 261, TikTok 149, Rumble 119, Facebook 19, Velora 12, VPZONE 11, BEAM 7, other platforms 40, not platform-specific 677.
 
 ![Conversations by streaming tool](assets/tools.png)
 
@@ -35,22 +37,27 @@ Every conversation has one **tool**: the tool it is mainly about. For a question
 
 | Category | What the questions are about | Records | Chains |
 |---|---|---|---|
-| `setup` | Setting up streams and tools: OBS, encoders, bitrate, browser sources, chatbots, commands, timers, alerts, going live on each platform | 332 | 79 |
-| `troubleshooting` | Fixing problems: dropped frames, black captures, alerts not showing or silent, bots not replying, timers not posting | 177 | 36 |
+| `setup` | Setting up streams and tools: OBS, encoders, bitrate, browser sources, chatbots, commands, timers, alerts, going live on each platform | 350 | 80 |
+| `troubleshooting` | Fixing problems: dropped frames, black captures, alerts not showing or silent, bots not replying, timers not posting | 189 | 36 |
 | `tools-choose` | Which tool to use for a job: alerts, chatbots, text to speech, tips, smart lights, viewer interaction | 209 | 76 |
 | `tools-compare` | Two or more named tools compared (StreamElements vs Streamlabs, Nightbot vs StreamElements, NVENC vs x264...) | 93 | 20 |
-| `platform-money` | How each platform pays: eligibility, revenue splits, payouts, tax forms, rules that affect earnings | 139 | 10 |
-| `small-streamer` | Earning and getting started with a small audience: what to set up first, tips, memberships, realistic expectations | 141 | 37 |
+| `platform-money` | How each platform pays: eligibility, revenue splits, payouts, tax forms, rules that affect earnings | 153 | 11 |
+| `small-streamer` | Earning and getting started with a small audience: what to set up first, tips, memberships, realistic expectations | 150 | 39 |
 | `stream-ideas` | What to stream: holiday and Christmas streams, subathons, streamathons, charity streams, community game nights, events | 74 | 19 |
 | `growth` | Growing a channel: schedules, raids, collabs, clips, tags and titles, keeping chat engaged | 48 | 6 |
+| `streamer-wisdom` | Advice from well-known streamers (Ludwig, Mizkif, Pokimane, CohhCarnage, Disguised Toast, Day9 and others), quoted from the source or paraphrased with credit, plus the practical takeaway | 132 | 26 |
+| `twitch-history` | Twitch's history and lore: Justin.tv, the Amazon purchase, Twitch Plays Pokémon, TwitchCon, records, policy changes, its own emotes | 143 | 26 |
+| `platform-history` | Other platforms' history: YouTube Live and YouTube Gaming, Mixer, Facebook Gaming, Kick, TikTok LIVE, Rumble, Trovo, DLive and others | 93 | 15 |
+| `small-platforms` | Newer and smaller platforms: Velora, BEAM, VPZONE, the Global Livestreaming Alliance, ANTISLAVE | 28 | 2 |
+| `community-culture` | Community culture: emotes and where they come from, BTTV/FFZ/7TV, r/LivestreamFail, chat habits, trolling eras and hate raids | 110 | 22 |
 | `landmark-howto` | Questions about Landmark (landmark.stream) by name: what it does and how to set it up | 175 | 44 |
 | `landmark-fix` | Fixing problems in Landmark | 49 | 13 |
-| **Total** | | **1,437** | **340** |
+| **Total** | | **1,996** | **435** |
 
-- **Single questions:** 1,097 records with one question and one answer.
-- **Chains:** 340 conversations of 4 to 8 messages in which the asker's follow-ups narrow down what they need. Some end at a tool, some at a platform's own feature, and some at "you don't need a tool for this".
-- **Splits:** `train` (1,365 records) and `validation` (72 records), about 95/5, stratified by category. Each record is one whole conversation, so no conversation is split across the two files.
-- **Answer length:** median 66 words per answer.
+- **Single questions:** 1,561 records with one question and one answer.
+- **Chains:** 435 conversations of 4 to 8 messages in which the asker's follow-ups narrow down what they need. Some end at a tool, some at a platform's own feature, and some at "you don't need a tool for this".
+- **Splits:** `train` (1,896 records) and `validation` (100 records), about 95/5, stratified by category. Each record is one whole conversation, so no conversation is split across the two files.
+- **Answer length:** median 63 words per answer.
 
 ## Record format
 
@@ -59,13 +66,13 @@ One JSON object per line:
 | Field | Type | Meaning |
 |---|---|---|
 | `id` | string | `<category>-<number>`, unique |
-| `category` | string | one of the ten categories above |
-| `platforms` | list of strings | `twitch`, `youtube`, `kick`, `tiktok`, `rumble`, `facebook`, or `general` alone when no platform is involved |
+| `category` | string | one of the fifteen categories above |
+| `platforms` | list of strings | `twitch`, `youtube`, `kick`, `tiktok`, `rumble`, `facebook`, `velora`, `beam`, `vpzone`, `other`, or `general` alone when no platform is involved |
 | `messages` | list | alternating `user` and `assistant` turns, starting with `user`; 2 messages for a single question, 4 to 8 for a chain |
 | `as_of` | string | the month the facts were read: `2026-11` or `2026-12` |
 | `sources` | list of strings | ids of the facts the answer relies on, listed in `SOURCES.md` |
-| `kind` | string | `technical`, `comparison`, `monetization`, `ideation`, `policy` or `growth` |
-| `platform` | string | `twitch`, `youtube`, `kick`, `tiktok`, `rumble`, `facebook`, `multi` or `none`; always matches `platforms` |
+| `kind` | string | `technical`, `comparison`, `monetization`, `ideation`, `policy`, `growth`, `history` or `culture` |
+| `platform` | string | `twitch`, `youtube`, `kick`, `tiktok`, `rumble`, `facebook`, `velora`, `beam`, `vpzone`, `other`, `multi` or `none`; always matches `platforms` |
 | `tool` | string | `nightbot`, `streamelements`, `streamlabs`, `streamerbot`, `lumiastream`, `obs`, `landmark`, `other` or `none` |
 
 These values are fixed. New releases add records, not new values, unless the card says so in the changelog.
@@ -120,6 +127,7 @@ The `messages` field is in the chat format most fine-tuning libraries take direc
 - Fine-tuning or evaluating assistants that answer live streamers' questions: OBS and encoder settings, chatbots, alerts, platform money and rules, stream ideas.
 - Retrieval: the answers are short and each cites its facts, so they work as a knowledge base with checkable sources.
 - Testing whether a model gives dated, specific answers instead of generic advice.
+- Teaching an assistant the history, lore and culture of live streaming, so it can explain an emote, a famous moment or a platform's past correctly.
 
 Not suited for: legal or tax advice, current prices without checking the source, or any language but English.
 
@@ -128,23 +136,27 @@ Not suited for: legal or tax advice, current prices without checking the source,
 1. **Facts first.** Facts were compiled from official sources and read on a stated date: Twitch, YouTube, Kick, TikTok, Rumble and Meta help centres, blogs and terms; the documentation, help and pricing pages of the tools streamers use (Nightbot, StreamElements, Streamlabs, Streamer.bot, Lumia Stream, OBS Studio, Fossabot, Moobot, Ko-fi, Throne, Fourthwall, Crowd Control, TikFinity, Tiltify, Restream, StreamYard and others); and Landmark's public documentation. Each fact has its source URL and read date.
 2. **Questions from real patterns.** The December 2026 additions paraphrase the kinds of questions people post on public forums (the OBS forums, the Nightbot and Streamer.bot communities, StreamElements and Streamlabs support communities, Lumia's forum) and in official FAQs. `SOURCES.md` lists the URL each question pattern came from. No post was copied and no username or personal detail was used.
 3. **Drafting.** Answers were drafted with the help of a language model, using only those facts, and cite the fact ids they use. Prices and rules carry their date.
-4. **Checks.** Separate passes checked facts against their official pages again and checked every record for accuracy, fairness to the products named, tone and duplication. Facts that could not be confirmed were removed with the records that depended on them. A validation script (`scripts/validate.py`) checks the format, the category values, that every source id exists and that ids and opening questions are unique.
+4. **History, culture and advice.** The second December update drew its facts from official announcements and blogs, major news outlets, and Wikipedia articles together with the sources they cite. Streamers' advice was taken from interviews, talks, articles and their own posts; a quote is used only where the exact words appear in the linked source, and archived copies are linked where the original is paywalled.
+5. **Checks.** Separate passes checked facts against their official pages again and checked every record for accuracy, fairness to the products named, tone and duplication. Facts that could not be confirmed were removed with the records that depended on them. A validation script (`scripts/validate.py`) checks the format, the category values, that every source id exists and that ids and opening questions are unique.
 
 ## Sources
 
-`SOURCES.md` lists every fact the answers rely on (1,129 facts), with its id, wording, source URL, the date it was read and how many records cite it. Pages that only render with JavaScript (Twitch's help centre, some TikTok, YouTube and Streamlabs pages) were read from a search engine's extract of the official page, and the file says so for each one. It ends with the question-pattern URLs.
+`SOURCES.md` lists every fact the answers rely on (1,804 facts), with its id, wording, source URL, the date it was read and how many records cite it. Pages that only render with JavaScript (Twitch's help centre, some TikTok, YouTube and Streamlabs pages) were read from a search engine's extract of the official page, and the file says so for each one. It ends with the question-pattern URLs.
 
 ## Limits
 
 - **Dated.** Facts were read in November and December 2026. Prices, revenue shares, payout thresholds, eligibility rules and feature lists change, sometimes monthly. Check the source before relying on a figure.
 - **Synthetic conversations.** The questions resemble real streamers' questions and follow public question patterns; they are not real users' messages, and no personal data is included.
-- **Coverage is uneven.** Twitch and OBS have the most records; Rumble and Facebook have the fewest. Console streaming, VTuber software, IRL bonding and music licensing are thin.
+- **Coverage is uneven.** Twitch and OBS have the most records; Facebook and the newer platforms have the fewest. Console streaming, VTuber software, IRL bonding and music licensing are thin.
+- **People and quotes.** Quotes from streamers appear in quotation marks only where the exact words were found in the linked source; everything else is a paraphrase with credit. Some quotes come from an outlet's write-up of a stream rather than the stream itself, and `SOURCES.md` says which. Living people are described neutrally; allegations are not included unless a question asks, and then only with their outcome.
+- **Hateful material is described, never reproduced.** Records about trolling eras and hate raids explain what happened without repeating slurs or spam.
 - **General technique advice.** Some setup and troubleshooting answers give general practice (filter order, testing upload speed, audio routing) that is not tied to a single cited fact.
 - **Not professional advice.** Answers about tax, age rules, gambling rules and contracts summarise what the platforms say; they are not legal or tax advice.
 - **English only.**
 
 ## Changelog
 
+- **2026-12 (second update):** 559 new conversations (1,996 in all) and 675 new facts. New categories `streamer-wisdom`, `twitch-history`, `platform-history`, `small-platforms` and `community-culture`. New kinds `history` and `culture`; `growth` now also holds advice. New platform values `velora`, `beam`, `vpzone` and `other`. 53 more Rumble conversations in `setup`, `platform-money`, `troubleshooting` and `small-streamer`.
 - **2026-12:** 577 new conversations (1,437 in all). New categories `stream-ideas` and `growth`. New fields `kind`, `platform` and `tool` on every record. More coverage of Nightbot, StreamElements, Streamlabs, Streamer.bot, Lumia Stream, OBS and encoders, and holiday, subathon and growth questions. Facts that changed since November were corrected and their records updated.
 - **2026-11:** first version, 860 conversations.
 
@@ -160,12 +172,14 @@ Not suited for: legal or tax advice, current prices without checking the source,
 }
 ```
 
+Hugging Face: https://huggingface.co/datasets/LandmarkStream/StreamerQA
+
 ## Files
 
 | Path | What it is |
 |---|---|
-| `data/train.jsonl` | 1,365 records |
-| `data/validation.jsonl` | 72 records |
+| `data/train.jsonl` | 1,896 records |
+| `data/validation.jsonl` | 100 records |
 | `SOURCES.md` | every fact the answers rely on, with source URL and date read, then the question-pattern URLs |
 | `assets/` | the charts on this page |
 | `scripts/validate.py` | checks the data (Python 3, standard library only) |

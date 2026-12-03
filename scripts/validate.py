@@ -16,11 +16,14 @@ import sys
 CATEGORIES = {
     "platform-money", "small-streamer", "tools-choose", "tools-compare",
     "setup", "troubleshooting", "landmark-howto", "landmark-fix",
-    "stream-ideas", "growth",
+    "stream-ideas", "growth", "twitch-history", "platform-history",
+    "streamer-wisdom", "community-culture", "small-platforms",
 }
-PLATFORMS = {"twitch", "youtube", "kick", "tiktok", "rumble", "facebook", "general"}
+PLATFORMS = {"twitch", "youtube", "kick", "tiktok", "rumble", "facebook", "velora", "beam",
+             "vpzone", "other", "general"}
 PLATFORM = PLATFORMS - {"general"} | {"multi", "none"}
-KINDS = {"technical", "monetization", "ideation", "growth", "comparison", "policy"}
+KINDS = {"technical", "monetization", "ideation", "growth", "comparison", "policy",
+         "history", "culture"}
 TOOLS = {"nightbot", "streamelements", "streamlabs", "streamerbot", "lumiastream",
          "obs", "landmark", "other", "none"}
 AS_OF = {"2026-11", "2026-12"}
@@ -149,7 +152,7 @@ def main():
     print(f"Single questions: {total - chains}   Chains (4 to 10 messages): {chains}")
     print("\nBy category:")
     for c in sorted(by_cat):
-        print(f"  {c:16} {by_cat[c]:5}")
+        print(f"  {c:18} {by_cat[c]:5}")
     for label, counter in (("kind", by_kind), ("platform", by_platform), ("tool", by_tool)):
         print(f"\nBy {label}:")
         for k, c in counter.most_common():

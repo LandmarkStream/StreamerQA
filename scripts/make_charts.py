@@ -19,15 +19,17 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
-# Validated categorical order (blue, orange, aqua, yellow, magenta, green).
-KIND_ORDER = ["technical", "comparison", "monetization", "ideation", "growth", "policy"]
+# Validated categorical order (blue, orange, aqua, yellow, magenta, green, violet, red).
+KIND_ORDER = ["technical", "comparison", "monetization", "ideation", "growth", "policy", "history", "culture"]
 KIND_LABEL = {
     "technical": "Technical",
     "comparison": "Comparison",
     "monetization": "Monetization",
     "ideation": "Ideation",
-    "growth": "Growth",
+    "growth": "Growth and advice",
     "policy": "Platform rules",
+    "history": "History and lore",
+    "culture": "Community culture",
 }
 KIND_COLOR = {
     "technical": "#257de0",
@@ -36,10 +38,13 @@ KIND_COLOR = {
     "ideation": "#f2a600",
     "growth": "#ee7fac",
     "policy": "#008a17",
+    "history": "#6a4ce2",
+    "culture": "#ec4647",
 }
 PLATFORM_LABEL = {
     "twitch": "Twitch", "youtube": "YouTube", "kick": "Kick", "tiktok": "TikTok",
-    "rumble": "Rumble", "facebook": "Facebook", "multi": "Several platforms",
+    "rumble": "Rumble", "facebook": "Facebook", "velora": "Velora", "beam": "BEAM",
+    "vpzone": "VPZONE", "other": "Other platforms", "multi": "Several platforms",
     "none": "Not platform-specific",
 }
 TOOL_LABEL = {
@@ -52,6 +57,9 @@ CATEGORY_LABEL = {
     "tools-compare": "Comparing tools", "platform-money": "Platform money and rules",
     "small-streamer": "Small streamers", "stream-ideas": "Stream ideas", "growth": "Growing a channel",
     "landmark-howto": "Landmark how-to", "landmark-fix": "Landmark fixes",
+    "twitch-history": "Twitch history and lore", "platform-history": "Other platforms' history",
+    "streamer-wisdom": "Advice from streamers", "community-culture": "Community culture",
+    "small-platforms": "Newer platforms",
 }
 # Rows that are buckets, not named items, go last whatever their size.
 TAIL = {"other", "none", "multi"}
@@ -158,18 +166,20 @@ def stacked(recs, field, labels, out, heading, sub, order=None):
     keys = order or ordered(totals, labels)
     keys = [k for k in keys if totals[k]]
     kinds = [k for k in KIND_ORDER if any(by[x][k] for x in keys)]
-    h = 0.52 * len(keys) + 2.4
+    # legend under the subtitle, in rows of up to four
+    rows = [kinds[i:i + 4] for i in range(0, len(kinds), 4)]
+    leg = 0.36 * len(rows)
+    h = 0.52 * len(keys) + 2.1 + leg
     fig = plt.figure(figsize=(11, h), dpi=150)
     title(fig, heading, sub)
-    # legend row under the subtitle
-    lx = fig.add_axes([0.03, 1 - 1.45 / h, 0.94, 0.3 / h])
-    lx.axis("off")
-    x = 0.0
-    for k in kinds:
-        lx.add_patch(plt.Rectangle((x, 0.2), 0.016, 0.6, color=KIND_COLOR[k], transform=lx.transAxes))
-        lx.text(x + 0.022, 0.5, KIND_LABEL[k], va="center", fontsize=11, transform=lx.transAxes)
-        x += 0.032 + 0.0105 * len(KIND_LABEL[k])
-    ax = fig.add_axes([0.24, 0.05, 0.68, 1 - 1.75 / h - 0.05])
+    for n, row in enumerate(rows):
+        lx = fig.add_axes([0.03, 1 - (1.45 + 0.36 * n) / h, 0.94, 0.3 / h])
+        lx.axis("off")
+        for i, k in enumerate(row):
+            x = i * 0.25
+            lx.add_patch(plt.Rectangle((x, 0.2), 0.016, 0.6, color=KIND_COLOR[k], transform=lx.transAxes))
+            lx.text(x + 0.022, 0.5, KIND_LABEL[k], va="center", fontsize=11, transform=lx.transAxes)
+    ax = fig.add_axes([0.24, 0.05, 0.68, 1 - (1.45 + leg) / h - 0.05])
     ys = list(range(len(keys)))[::-1]
     left = [0] * len(keys)
     for k in kinds:
@@ -200,10 +210,12 @@ def main():
                 "Conversations by streaming tool",
                 "The tool each conversation is mainly about")
     cat_order = ["setup", "troubleshooting", "tools-choose", "tools-compare", "platform-money",
-                 "small-streamer", "stream-ideas", "growth", "landmark-howto", "landmark-fix"]
+                 "small-streamer", "stream-ideas", "growth", "streamer-wisdom", "twitch-history",
+                 "platform-history", "small-platforms", "community-culture", "landmark-howto",
+                 "landmark-fix"]
     stacked(recs, "category", CATEGORY_LABEL, os.path.join(out_dir, "kind_by_category.png"),
             "Kinds of question in each category",
-            "Technical, ideation, money, growth, comparison and rules questions per category",
+            "What kind of question each category holds",
             order=cat_order)
     stacked(recs, "tool", TOOL_LABEL, os.path.join(out_dir, "kind_by_tool.png"),
             "Kinds of question for each tool",
